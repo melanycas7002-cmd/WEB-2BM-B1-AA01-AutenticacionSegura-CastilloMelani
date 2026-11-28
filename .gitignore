@@ -1,0 +1,21 @@
+﻿# Archivos generados por .NET
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.rsuser
+
+# Configuraciones locales y secretos
+appsettings.Development.json
+secrets.json
+.env
+.env.*
+!.env.example
+
+# Registros y archivos temporales
+*.log
+*.tmp
+*.bak

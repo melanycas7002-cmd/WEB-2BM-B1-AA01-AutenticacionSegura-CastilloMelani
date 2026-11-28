@@ -1,0 +1,98 @@
+
+@model AutenticacionSegura.ViewModels.PerfilViewModel
+
+@{
+    ViewData["Title"] = "Mi perfil";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+
+            <div class="card shadow border-0">
+                <div class="card-body p-4 p-md-5">
+
+                    <div class="text-center mb-4">
+                        <h2 class="fw-bold">Mi perfil</h2>
+                        <p class="text-muted">
+                            Consulta la información de tu cuenta.
+                        </p>
+                    </div>
+
+                    @if (TempData["Mensaje"] != null)
+                    {
+                        <div class="alert alert-success">
+                            @TempData["Mensaje"]
+                        </div>
+                    }
+
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">
+                            Nombre completo
+                        </label>
+                        <div class="form-control bg-light">
+                            @Model.NombreCompleto
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">
+                            Correo electrónico
+                        </label>
+                        <div class="form-control bg-light">
+                            @Model.Email
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">
+                            Rol del usuario
+                        </label>
+                        <div class="form-control bg-light">
+                            @string.Join(", ", Model.Roles)
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="form-label fw-bold">
+                            Estado de la cuenta
+                        </label>
+
+                        @if (Model.EstaActivo)
+                        {
+                            <div>
+                                <span class="badge bg-success">
+                                    Activa
+                                </span>
+                            </div>
+                        }
+                        else
+                        {
+                            <div>
+                                <span class="badge bg-danger">
+                                    Inactiva
+                                </span>
+                            </div>
+                        }
+                    </div>
+
+                    <div class="d-grid gap-2">
+                        <a asp-controller="Account"
+                           asp-action="ChangePassword"
+                           class="btn btn-primary">
+                            Cambiar contraseña
+                        </a>
+
+                        <a asp-controller="Home"
+                           asp-action="Index"
+                           class="btn btn-outline-secondary">
+                            Volver al inicio
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

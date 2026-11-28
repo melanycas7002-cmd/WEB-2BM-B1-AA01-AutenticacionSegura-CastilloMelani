@@ -1,0 +1,235 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+
+/* =========================================
+   AUTENTICACIONSEGURA - ESTILO ROSA
+   ========================================= */
+
+:root {
+    --rosa-claro: #F8D7E5;
+    --rosa-medio: #E9A8C3;
+    --rosa-fuerte: #C76B91;
+    --rosa-oscuro: #A64D75;
+    --fondo: #FFF7FA;
+    --texto: #493641;
+    --blanco: #FFFFFF;
+}
+
+/* Fondo general */
+body {
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Barra de navegación */
+.navbar {
+    background-color: var(--blanco) !important;
+    padding: 15px 25px;
+    box-shadow: 0 3px 15px rgba(199, 107, 145, 0.12);
+}
+
+.navbar-brand {
+    color: var(--rosa-oscuro) !important;
+    font-weight: 700;
+    font-size: 21px;
+}
+
+.nav-link {
+    color: var(--texto) !important;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--rosa-fuerte) !important;
+}
+
+/* Tarjetas */
+.card {
+    border: none !important;
+    border-radius: 18px !important;
+    background-color: var(--blanco);
+    box-shadow: 0 5px 20px rgba(199, 107, 145, 0.10);
+    overflow: hidden;
+}
+
+.card-body {
+    padding: 28px;
+}
+
+/* Títulos */
+h1, h2, h3, h4 {
+    color: var(--rosa-oscuro);
+    font-weight: 700;
+}
+
+/* Botones */
+.btn-primary {
+    background-color: var(--rosa-fuerte) !important;
+    border-color: var(--rosa-fuerte) !important;
+    color: white !important;
+    border-radius: 10px;
+    padding: 9px 20px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: var(--rosa-oscuro) !important;
+    border-color: var(--rosa-oscuro) !important;
+    transform: translateY(-2px);
+}
+
+.btn-outline-primary {
+    color: var(--rosa-oscuro) !important;
+    border-color: var(--rosa-medio) !important;
+    border-radius: 9px;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--rosa-fuerte) !important;
+    color: white !important;
+}
+
+/* Botones secundarios */
+.btn-secondary {
+    background-color: var(--rosa-claro);
+    border-color: var(--rosa-claro);
+    color: var(--rosa-oscuro);
+}
+
+/* Campos de formulario */
+.form-control,
+.form-select {
+    border: 1px solid #EAC5D5;
+    border-radius: 10px;
+    padding: 11px 13px;
+    background-color: #FFFCFD;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--rosa-fuerte);
+    box-shadow: 0 0 0 0.2rem rgba(199, 107, 145, 0.15);
+}
+
+/* Etiquetas */
+.form-label {
+    color: var(--texto);
+    font-weight: 600;
+}
+
+/* Tablas administrativas */
+.table {
+    color: var(--texto);
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: var(--rosa-claro);
+    color: var(--rosa-oscuro);
+    border-bottom: none;
+    padding: 15px;
+}
+
+.table tbody td {
+    padding: 14px;
+}
+
+.table-hover tbody tr:hover {
+    background-color: #FFF0F5;
+}
+
+/* Alertas */
+.alert-success {
+    background-color: #E6F4EA;
+    border-color: #C4E6CE;
+    color: #28643B;
+    border-radius: 10px;
+}
+
+.alert-danger {
+    border-radius: 10px;
+}
+
+/* Insignias */
+.badge.bg-success {
+    background-color: #76B895 !important;
+}
+
+.badge.bg-danger {
+    background-color: #D77D98 !important;
+}
+
+/* Enlaces */
+a {
+    color: var(--rosa-oscuro);
+}
+
+a:hover {
+    color: var(--rosa-fuerte);
+}
+
+/* Pie de página */
+footer {
+    background-color: white;
+    padding: 15px 0;
+    margin-top: 40px;
+    border-top: 1px solid var(--rosa-claro) !important;
+}
+
+/* Transiciones */
+.card,
+.btn,
+.form-control {
+    transition: all 0.25s ease;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 576px) {
+    .navbar {
+        padding: 12px;
+    }
+
+    .card-body {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
